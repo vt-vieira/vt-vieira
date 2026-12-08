@@ -7,7 +7,7 @@
 
 ### - Here you will find some technologies that I am studying:
 ---
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,py,django,flask)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=,py,django,flask)](https://skillicons.dev)
 
 <div style="display: inline_block"><br/>
   <img align="center" alt="html5" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
